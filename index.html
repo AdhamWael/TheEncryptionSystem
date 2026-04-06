@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hieroglyphic Name Encryption System | Sarcophagus Archival</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>The Hieroglyphic Name Encryption System</h1>
+        <div class="subtitle">Write your name and see the magic</div>
+    </header>
+
+    <main class="input-container">
+        <label for="nameInput"
+            style="font-family: var(--font-display); color: var(--text-secondary); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 0.1rem;">Enter
+            Your Name</label>
+        <input type="text" id="nameInput" placeholder="TYPE YOUR NAME..." autocomplete="off">
+        <div class="button-group">
+            <button id="encryptBtn">Encrypt my name</button>
+            <button id="clearBtn"
+                style="background: rgba(255,255,255,0.05); color: var(--text-secondary); border: 1px solid var(--glass-border);">Clear</button>
+        </div>
+    </main>
+
+    <div id="roadmap" class="roadmap">
+        <div class="roadmap-line"></div>
+        <!-- Roadmap steps will be injected here -->
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
